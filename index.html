@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cyvanta — Cybersecurity Insights & Tools</title>
+  <meta name="description" content="Cyvanta — cybersecurity articles, books, and tools by Farsilyez. Modern insights, secure tools, and an online store." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Cyvanta</a>
+      <nav class="nav" id="main-nav">
+        <a href="#home">Home</a>
+        <a href="#blog">Blog</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="cart-toggle" aria-label="Open cart">Cart <span id="cart-count">0</span></button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content glass">
+          <h1>Cyvanta</h1>
+          <p class="subtitle">Cybersecurity insights, guides, and tools — handcrafted by Farsilyez.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#blog">Explore Articles</a>
+            <a class="btn btn-alt" href="#products">View Store</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <!-- decorative illustration placeholder -->
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=12b8fdd6b8b9adf642b2b32e3b3df9f0" alt="cybersecurity concept" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="container features">
+      <div class="glass-grid">
+        <article class="glass card">
+          <h3>In-depth research</h3>
+          <p>Long-form analysis, threat reports, and practical walkthroughs for security professionals.</p>
+        </article>
+        <article class="glass card">
+          <h3>Tools & Books</h3>
+          <p>Buy tools, ebooks, and companion materials created and supported by Cyvanta.</p>
+        </article>
+        <article class="glass card">
+          <h3>Earn with ads</h3>
+          <p>Monetize with ad slots integrated easily — add your AdSense or ad partner script in the placeholder.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Blog preview -->
+    <section class="container" id="blog">
+      <h2>Latest from the Blog</h2>
+      <div id="posts" class="posts-grid">
+        <!-- Posts rendered by scripts.js -->
+      </div>
+      <a class="btn btn-outline" href="#blog">Read all posts</a>
+    </section>
+
+    <!-- Products -->
+    <section class="container" id="products">
+      <h2>Products</h2>
+      <div id="products-list" class="products-grid">
+        <!-- Products rendered by scripts.js -->
+      </div>
+    </section>
+
+    <!-- Ad slot placeholder -->
+    <section class="container">
+      <div class="ad-slot glass" id="ad-slot-1" aria-label="Ad placeholder">
+        <!-- Replace this div with your ad provider's script snippet (AdSense, etc.) -->
+        <div class="ad-placeholder">Ad Slot (replace with AdSense or partner script)</div>
+      </div>
+    </section>
+
+    <!-- About & Contact -->
+    <section class="container split" id="about">
+      <div class="glass panel">
+        <h2>About Cyvanta</h2>
+        <p>Cyvanta delivers practical cybersecurity content and developer-ready tools. Built by Farsilyez — secure by design, pragmatic by choice.</p>
+      </div>
+      <div class="glass panel" id="contact">
+        <h2>Contact & Newsletter</h2>
+        <p>Join the mailing list for release announcements and exclusive discounts on tools and books.</p>
+        <form id="newsletter-form">
+          <label for="email" class="visually-hidden">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items">
+      <!-- items populated by JS -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <span id="cart-total">0.00</span> USD</div>
+      <button id="checkout-btn" class="btn btn-primary">Checkout</button>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Cyvanta — All rights reserved.</div>
+      <div class="socials">
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/scripts.js"></script>
+</body>
+</html>
